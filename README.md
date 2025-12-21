@@ -7,7 +7,6 @@
 **Author**: Ouhassine Wissal Ouarda / ADSI
 
 ## Project Overview
-
 This project demonstrates OLAP (Online Analytical Processing) operations on a simulated dataset of fruit sales across multiple supermarkets, years, and geographic zones.
 
 ## Dataset Structure
